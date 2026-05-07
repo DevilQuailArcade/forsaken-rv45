@@ -1,4 +1,4 @@
-
+new Script for forsaken offers the most advanced forsaken Script, with god mode and auto-farm. Perfect for dominating any match.
 
 
 
